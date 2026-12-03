@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Check, ShieldCheck, Zap, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Check } from 'lucide-react';
 import { CHECKOUT_URL, QuizAnswers } from '../../types';
 
 interface Stage15FinalCtaProps {
@@ -31,14 +31,7 @@ export const Stage15FinalCta: React.FC<Stage15FinalCtaProps> = ({ answers }) => 
         </div>
 
         {/* Customized User Summary Recap Card */}
-        <div className="p-4 sm:p-5 rounded-2xl bg-zinc-900/80 border border-zinc-800 text-left space-y-3">
-          <div className="flex items-center justify-between border-b border-zinc-850 pb-2">
-            <span className="text-[10px] font-bold tracking-widest text-orange-400 uppercase flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5" /> Seu Diagnóstico Personalizado
-            </span>
-            <span className="text-[10px] text-zinc-400 uppercase font-mono">100% Concluído</span>
-          </div>
-
+        <div className="p-4 sm:p-5 rounded-2xl bg-zinc-900/80 border border-zinc-800 text-left">
           <div className="grid grid-cols-2 gap-2 text-xs">
             <div className="p-2.5 rounded-lg bg-zinc-950/60 border border-zinc-850">
               <span className="text-[10px] uppercase text-zinc-400 block font-medium">Seu Objetivo</span>

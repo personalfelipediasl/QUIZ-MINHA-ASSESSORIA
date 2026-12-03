@@ -98,7 +98,6 @@ export default function App() {
               'Melhorar meu tempo nos 5 km',
               'Correr 10 km',
               'Melhorar meu tempo nos 10 km',
-              'Correr 21 km',
               'Outro',
             ]}
             selectedOption={answers.objetivo}
@@ -159,7 +158,7 @@ export default function App() {
               'Sim, sei exatamente',
               'Mais ou menos',
               'Nem sempre',
-              'Na maioria das vezes, não',
+              'Na realidade, nunca sei.',
             ]}
             selectedOption={answers.consciencia}
             onSelectOption={(opt) => updateAnswer('consciencia', opt)}
@@ -203,7 +202,7 @@ export default function App() {
               'Sim. Sei o que estou fazendo e por quê.',
               'Tenho uma ideia, mas não muita clareza.',
               'Vou decidindo treino por treino.',
-              'Sinceramente, não sei.',
+              'Sinceramente, não!',
             ]}
             selectedOption={answers.reflexao}
             onSelectOption={(opt) => updateAnswer('reflexao', opt)}

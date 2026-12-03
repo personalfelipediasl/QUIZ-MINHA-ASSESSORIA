@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Sliders, PlayCircle, BarChart3, Check } from 'lucide-react';
+import { ArrowRight, Sliders, PlayCircle, BarChart3, Check, FileDown } from 'lucide-react';
 
 interface Stage11SolutionProps {
   onNext: () => void;
@@ -99,6 +99,22 @@ export const Stage11Solution: React.FC<Stage11SolutionProps> = ({ onNext }) => {
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Extra Highlight: PDF & Parceiro de treino */}
+        <div className="relative overflow-hidden p-5 rounded-2xl bg-gradient-to-br from-orange-500/20 via-zinc-900 to-zinc-950 border-2 border-orange-500/60 shadow-xl shadow-orange-500/15 space-y-3">
+          <div className="absolute -top-10 -right-10 w-36 h-36 bg-orange-500/20 rounded-full blur-2xl pointer-events-none" />
+          <div className="relative z-10 flex items-center gap-3">
+            <div className="w-9 h-9 rounded-xl bg-orange-500 text-white flex items-center justify-center shrink-0 shadow-md shadow-orange-500/30">
+              <FileDown className="w-5 h-5" />
+            </div>
+            <span className="text-xs font-extrabold uppercase tracking-widest text-orange-400 font-display">
+              App, PDF e Parceiro de Treino
+            </span>
+          </div>
+          <p className="relative z-10 text-sm sm:text-base text-zinc-100 leading-relaxed font-medium">
+            Você pode baixar suas planilhas ou manter no app. Melhor ainda, pode inclusive montar o treino do seu <strong className="text-white font-bold">Parceiro de treino</strong>. Basta fazer o cadastro dele com o <strong className="text-orange-400 font-bold">VO2max</strong> e compartilhar o treino em <strong className="text-white font-bold">PDF</strong>.
+          </p>
         </div>
       </div>
 
